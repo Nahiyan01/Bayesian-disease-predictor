@@ -1,0 +1,654 @@
+{
+  "diseases": [
+    {
+      "name": "copd_asthma_exacerbation",
+      "prior": 0.24386075380048572
+    },
+    {
+      "name": "heart_failure_pulmonary_edema",
+      "prior": 0.4171988845911666
+    },
+    {
+      "name": "ild_fibrosis",
+      "prior": 0.007825852298281909
+    },
+    {
+      "name": "pleural_or_lung_malignancy",
+      "prior": 0.023297652244310515
+    },
+    {
+      "name": "pneumonia",
+      "prior": 0.23864351893496447
+    },
+    {
+      "name": "pulmonary_embolism",
+      "prior": 0.05972834397769182
+    },
+    {
+      "name": "pulmonary_hypertension_rv_failure",
+      "prior": 0.009444994153098856
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "rad_fibrosis",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.0488358886996025
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.06707460578959755
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.7142857142857143
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.0642570281124498
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.10614525139664804
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.07104795737122557
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.13829787234042554
+        }
+      ],
+      "discrimination": 0.6654498255861118,
+      "mean_observation_rate": 0.8654525070362151,
+      "score": 0.5759152198603125
+    },
+    {
+      "name": "rad_pleural_effusion",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.37762634866553096
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.6446222640621323
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.40476190476190477
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.9116465863453815
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.5960464116888697
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.4404973357015986
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.5
+        }
+      ],
+      "discrimination": 0.5340202376798506,
+      "mean_observation_rate": 0.8654525070362151,
+      "score": 0.4621691535081022
+    },
+    {
+      "name": "rad_edema",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.2402044293015332
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.716168510237703
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.42857142857142855
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.3895582329317269
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.4611087236785561
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.261101243339254
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.3829787234042553
+        }
+      ],
+      "discrimination": 0.4759640809361698,
+      "mean_observation_rate": 0.8654525070362151,
+      "score": 0.4119243071053962
+    },
+    {
+      "name": "rad_pneumonia",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.47189097103918226
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.4982348787950106
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.5833333333333334
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.6506024096385542
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.842286205414697
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.4511545293072824
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.3829787234042553
+        }
+      ],
+      "discrimination": 0.4593074820104417,
+      "mean_observation_rate": 0.8654525070362151,
+      "score": 0.39750881180642805
+    },
+    {
+      "name": "creatinine_high",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.13107947805456702
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.5169356671970903
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.21428571428571427
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.12449799196787148
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.2517834662190516
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.12147887323943662
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.1523809523809524
+        }
+      ],
+      "discrimination": 0.39545679395765365,
+      "mean_observation_rate": 0.8851777445994876,
+      "score": 0.35004955296198015
+    },
+    {
+      "name": "rad_ground_glass",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.07836456558773425
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.1167333490232996
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.4523809523809524
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.17670682730923695
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.24538031800601634
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.1811722912966252
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.18085106382978725
+        }
+      ],
+      "discrimination": 0.37401638679321814,
+      "mean_observation_rate": 0.8654525070362151,
+      "score": 0.3236934196228174
+    },
+    {
+      "name": "tachycardia",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.44452635458901585
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.32025862068965516
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.3707865168539326
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.5478927203065134
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.5065913370998116
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.45645645645645644
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.35514018691588783
+        }
+      ],
+      "discrimination": 0.2276340996168582,
+      "mean_observation_rate": 1.0,
+      "score": 0.2276340996168582
+    },
+    {
+      "name": "age_80_plus",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.08035385182454848
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.29008620689655173
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.15730337078651685
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.13409961685823754
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.20301318267419963
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.11861861861861862
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.09345794392523364
+        }
+      ],
+      "discrimination": 0.20973235507200327,
+      "mean_observation_rate": 1.0,
+      "score": 0.20973235507200327
+    },
+    {
+      "name": "tachypnea",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.43641725027644673
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.48125
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.5730337078651685
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.5172413793103449
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.5370998116760829
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.3783783783783784
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.38317757009345793
+        }
+      ],
+      "discrimination": 0.1946553294867901,
+      "mean_observation_rate": 1.0,
+      "score": 0.1946553294867901
+    },
+    {
+      "name": "high_acuity",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.6428308145963878
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.8284482758620689
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.8202247191011236
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.8237547892720306
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.7853107344632768
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.8318318318318318
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.7850467289719626
+        }
+      ],
+      "discrimination": 0.18900101723544405,
+      "mean_observation_rate": 1.0,
+      "score": 0.18900101723544405
+    },
+    {
+      "name": "fever",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.035753778105418355
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.040948275862068964
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.07865168539325842
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.034482758620689655
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.20564971751412428
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.042042042042042045
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.07476635514018691
+        }
+      ],
+      "discrimination": 0.17116695889343464,
+      "mean_observation_rate": 1.0,
+      "score": 0.17116695889343464
+    },
+    {
+      "name": "wbc_high",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.4014167650531287
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.3040109389243391
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.44047619047619047
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.3387096774193548
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.47593135203013814
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.31762652705061084
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.34615384615384615
+        }
+      ],
+      "discrimination": 0.17192041310579903,
+      "mean_observation_rate": 0.8847471912304481,
+      "score": 0.152106102610534
+    },
+    {
+      "name": "complaint_chest_pain",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.12458532989310726
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.11508620689655172
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.06741573033707865
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.09195402298850575
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.07532956685499058
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.21771771771771772
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.18691588785046728
+        }
+      ],
+      "discrimination": 0.15030198738063907,
+      "mean_observation_rate": 1.0,
+      "score": 0.15030198738063907
+    },
+    {
+      "name": "complaint_cough",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.12716549944710653
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.03879310344827586
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.06741573033707865
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.05363984674329502
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.14274952919020717
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.028528528528528527
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.056074766355140186
+        }
+      ],
+      "discrimination": 0.11422100066167865,
+      "mean_observation_rate": 1.0,
+      "score": 0.11422100066167865
+    },
+    {
+      "name": "hypoxemia",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.13969775156653153
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.1566810344827586
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.19101123595505617
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.13793103448275862
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.22448210922787193
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.12312312312312312
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.16822429906542055
+        }
+      ],
+      "discrimination": 0.1013589861047488,
+      "mean_observation_rate": 1.0,
+      "score": 0.1013589861047488
+    },
+    {
+      "name": "hypotension",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.03133063029856248
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.07025862068965517
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.033707865168539325
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.04980842911877394
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.09529190207156309
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.05855855855855856
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.07476635514018691
+        }
+      ],
+      "discrimination": 0.06396127177300061,
+      "mean_observation_rate": 1.0,
+      "score": 0.06396127177300061
+    },
+    {
+      "name": "severe_hypoxemia",
+      "causes": [
+        {
+          "disease": "copd_asthma_exacerbation",
+          "probability": 0.04791743457427202
+        },
+        {
+          "disease": "heart_failure_pulmonary_edema",
+          "probability": 0.0665948275862069
+        },
+        {
+          "disease": "ild_fibrosis",
+          "probability": 0.10112359550561797
+        },
+        {
+          "disease": "pleural_or_lung_malignancy",
+          "probability": 0.04597701149425287
+        },
+        {
+          "disease": "pneumonia",
+          "probability": 0.09227871939736347
+        },
+        {
+          "disease": "pulmonary_embolism",
+          "probability": 0.04354354354354354
+        },
+        {
+          "disease": "pulmonary_hypertension_rv_failure",
+          "probability": 0.08411214953271028
+        }
+      ],
+      "discrimination": 0.057580051962074434,
+      "mean_observation_rate": 1.0,
+      "score": 0.057580051962074434
+    }
+  ],
+  "excluded_diseases": [
+    "other_dyspnea"
+  ],
+  "excluded_findings": [
+    "paced_rhythm",
+    "rad_pleural_plaques"
+  ],
+  "minimum_finding_discrimination": 0.05
+}
